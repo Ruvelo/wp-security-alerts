@@ -1,0 +1,89 @@
+/* Ruvelo Security Alerts in the admin: the Security alerts screen and the dashboard widget. */
+.ruvelo-sa {
+    --ruvelo-sa-bg: #ffffff;
+    --ruvelo-sa-subtle: #f8f8fc;
+    --ruvelo-sa-muted: #f0f0f7;
+    --ruvelo-sa-line: #e4e4ef;
+    --ruvelo-sa-ink: #16162a;
+    --ruvelo-sa-text-2: #4b4b63;
+    --ruvelo-sa-text-3: #6b6b82;
+    --ruvelo-sa-accent: #3d4eff;
+    --ruvelo-sa-accent-2: #a78bfa;
+    --ruvelo-sa-accent-ink: #2b38d6;
+    --ruvelo-sa-accent-soft: #eef0ff;
+    --ruvelo-sa-danger: #e5384f;
+    --ruvelo-sa-danger-ink: #b01f33;
+    --ruvelo-sa-danger-soft: #fdecef;
+    --ruvelo-sa-warning: #b26a00;
+    --ruvelo-sa-warning-ink: #8f5500;
+    --ruvelo-sa-warning-soft: #fff4e0;
+    --ruvelo-sa-success: #167a4a;
+    --ruvelo-sa-success-soft: #e8f8ef;
+    --ruvelo-sa-radius: 8px;
+    --ruvelo-sa-radius-lg: 14px;
+}
+
+.ruvelo-sa .ruvelo-sa-quiet { color: var(--ruvelo-sa-text-3); }
+
+/* The stripe, on the screen only */
+.wrap.ruvelo-sa > h1 { position: relative; padding-top: 14px; }
+.wrap.ruvelo-sa > h1::before { content: ""; position: absolute; top: 0; left: 0; width: 48px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--ruvelo-sa-accent), var(--ruvelo-sa-accent-2)); }
+
+.ruvelo-sa-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 12px 0 16px; max-width: 72rem; }
+.ruvelo-sa-status { margin: 0; color: var(--ruvelo-sa-text-2); font-size: 14px; }
+.ruvelo-sa-head form { margin: 0; }
+
+/* Panels */
+.ruvelo-sa-panel { max-width: 52rem; margin: 16px 0; padding: 16px 20px; border: 1px solid var(--ruvelo-sa-line); border-radius: var(--ruvelo-sa-radius-lg); background: var(--ruvelo-sa-subtle); }
+.ruvelo-sa-panel h2 { margin-top: 0; font-size: 16px; color: var(--ruvelo-sa-accent-ink); }
+.ruvelo-sa-panel--accent { background: var(--ruvelo-sa-accent-soft); border-color: transparent; }
+.ruvelo-sa-panel--ok { background: var(--ruvelo-sa-success-soft); border-color: transparent; color: var(--ruvelo-sa-success); }
+.ruvelo-sa-panel ol { margin-left: 1.4em; }
+
+/* Counts */
+.ruvelo-sa-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 8px; max-width: 72rem; margin: 0 0 16px; padding: 0; list-style: none; }
+.ruvelo-sa-tile { margin: 0; padding: 10px 14px; border: 1px solid var(--ruvelo-sa-line); border-radius: var(--ruvelo-sa-radius); background: var(--ruvelo-sa-bg); }
+.ruvelo-sa-tile-n { display: block; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ruvelo-sa-ink); }
+.ruvelo-sa-tile-l { display: block; color: var(--ruvelo-sa-text-3); font-size: 12px; }
+.ruvelo-sa-tile--exploited, .ruvelo-sa-tile--critical { border-color: var(--ruvelo-sa-danger); background: var(--ruvelo-sa-danger-soft); }
+.ruvelo-sa-tile--exploited .ruvelo-sa-tile-n, .ruvelo-sa-tile--critical .ruvelo-sa-tile-n { color: var(--ruvelo-sa-danger-ink); }
+.ruvelo-sa-tile--high { border-color: var(--ruvelo-sa-warning); background: var(--ruvelo-sa-warning-soft); }
+.ruvelo-sa-tile--high .ruvelo-sa-tile-n { color: var(--ruvelo-sa-warning-ink); }
+
+/* Badges: text always says what the colour means */
+.ruvelo-sa-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 4px; }
+.ruvelo-sa-badge { display: inline-flex; align-items: center; gap: .4rem; border-radius: 999px; padding: .1rem .6rem; font-size: 12px; font-weight: 500; line-height: 1.6; white-space: nowrap; background: var(--ruvelo-sa-muted); color: var(--ruvelo-sa-text-2); }
+.ruvelo-sa-badge::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; }
+.ruvelo-sa-tone-exploited { background: var(--ruvelo-sa-danger-ink); color: #ffffff; }
+.ruvelo-sa-tone-critical { background: var(--ruvelo-sa-danger-soft); color: var(--ruvelo-sa-danger-ink); }
+.ruvelo-sa-tone-high { background: var(--ruvelo-sa-warning-soft); color: var(--ruvelo-sa-warning-ink); }
+.ruvelo-sa-tone-medium { background: var(--ruvelo-sa-accent-soft); color: var(--ruvelo-sa-accent-ink); }
+
+/* The table */
+.ruvelo-sa-table { max-width: 72rem; border-radius: var(--ruvelo-sa-radius); }
+.ruvelo-sa-table th[scope="row"] { font-weight: 400; min-width: 10rem; }
+.ruvelo-sa-table tr.is-exploited th[scope="row"] { box-shadow: inset 3px 0 0 var(--ruvelo-sa-danger); }
+.ruvelo-sa-table td:last-child { white-space: nowrap; }
+.ruvelo-sa-exploited { margin: 4px 0 0; color: var(--ruvelo-sa-danger-ink); }
+.ruvelo-sa a:focus, .ruvelo-sa .button:focus { box-shadow: 0 0 0 2px var(--ruvelo-sa-accent); outline: 2px solid transparent; }
+
+.ruvelo-sa-settings { max-width: 52rem; }
+.ruvelo-sa-credits { max-width: 52rem; margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--ruvelo-sa-line); color: var(--ruvelo-sa-text-3); font-size: 12px; }
+
+/* The dashboard widget */
+.ruvelo-sa-widget .ruvelo-sa-tiles { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.ruvelo-sa-widget .ruvelo-sa-tile { padding: 6px 8px; }
+.ruvelo-sa-widget .ruvelo-sa-tile-n { font-size: 16px; }
+.ruvelo-sa-widget .ruvelo-sa-tile-l { font-size: 11px; }
+.ruvelo-sa-summary.has-findings { color: var(--ruvelo-sa-danger-ink); }
+.ruvelo-sa-widget-list { margin: 0; }
+.ruvelo-sa-widget-list li { display: grid; gap: 4px; margin: 0; padding: 10px 0; border-top: 1px solid var(--ruvelo-sa-line); }
+.ruvelo-sa-widget-title { color: var(--ruvelo-sa-text-2); }
+.ruvelo-sa-widget-foot { margin-bottom: 0; }
+
+@media screen and (max-width: 782px) {
+    .ruvelo-sa-table thead { display: none; }
+    .ruvelo-sa-table tr, .ruvelo-sa-table th, .ruvelo-sa-table td { display: block; }
+    .ruvelo-sa-table td:last-child { white-space: normal; }
+    .ruvelo-sa-widget .ruvelo-sa-tiles { grid-template-columns: repeat(3, 1fr); }
+}

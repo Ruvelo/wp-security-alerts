@@ -1,0 +1,458 @@
+# Copyright (C) 2026 Ruvelo
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ruvelo Security Alerts 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ruvelo-security-alerts\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T23:58:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ruvelo-security-alerts\n"
+
+#. Plugin Name of the plugin
+#: ruvelo-security-alerts.php
+msgid "Ruvelo Security Alerts"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ruvelo-security-alerts.php
+msgid "https://github.com/Ruvelo/wp-security-alerts"
+msgstr ""
+
+#. Description of the plugin
+#: ruvelo-security-alerts.php
+msgid "Know when WordPress, a plugin or a theme on your site has a known vulnerability. Exploited flaws first, each with the version that fixes it."
+msgstr ""
+
+#. Author of the plugin
+#: ruvelo-security-alerts.php
+msgid "Ruvelo"
+msgstr ""
+
+#. Author URI of the plugin
+#: ruvelo-security-alerts.php
+msgid "https://github.com/Ruvelo"
+msgstr ""
+
+#: src/Admin/Admin.php:37
+#: src/Admin/Admin.php:60
+#: src/Admin/Dashboard.php:24
+#: src/Admin/Page.php:35
+msgid "Security alerts"
+msgstr ""
+
+#: src/Admin/Admin.php:67
+msgid "Sorry, you are not allowed to run security checks."
+msgstr ""
+
+#: src/Admin/Admin.php:77
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#: src/Admin/Dashboard.php:33
+msgid "Add your free Wordfence Intelligence API key to start checking WordPress, your plugins and themes for known vulnerabilities."
+msgstr ""
+
+#: src/Admin/Dashboard.php:34
+#: src/Admin/SiteHealth.php:54
+msgid "Add your free key"
+msgstr ""
+
+#. translators: %s: number of other findings
+#: src/Admin/Dashboard.php:58
+#, php-format
+msgid "See %s more"
+msgid_plural "See all %s more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Dashboard.php:59
+#: src/Admin/SiteHealth.php:41
+msgid "Open Security alerts"
+msgstr ""
+
+#: src/Admin/Page.php:26
+msgid "Sorry, you are not allowed to view security alerts."
+msgstr ""
+
+#: src/Admin/Page.php:38
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/Page.php:41
+msgid "Checking in the background. Reload this page in a minute to see the results."
+msgstr ""
+
+#: src/Admin/Page.php:48
+msgid "Check now"
+msgstr ""
+
+#: src/Admin/Page.php:58
+msgid "The results below are from the last check that worked."
+msgstr ""
+
+#: src/Admin/Page.php:75
+msgid "Add your free Wordfence Intelligence API key"
+msgstr ""
+
+#: src/Admin/Page.php:76
+msgid "Vulnerability data comes from Wordfence Intelligence, which is free, including for commercial use, but needs an API key. It takes a minute:"
+msgstr ""
+
+#. translators: %s: link to Wordfence
+#: src/Admin/Page.php:79
+#, php-format
+msgid "Sign in or create a free account at %s."
+msgstr ""
+
+#: src/Admin/Page.php:82
+msgid "In your account, open Integrations and create a Wordfence Intelligence API key."
+msgstr ""
+
+#: src/Admin/Page.php:83
+msgid "Paste it in <a href=\"#settings\">Settings</a> below. The first check starts right away."
+msgstr ""
+
+#: src/Admin/Page.php:84
+msgid "Wordfence’s guide to the API"
+msgstr ""
+
+#: src/Admin/Page.php:94
+#: src/Admin/View.php:127
+msgid "No known vulnerabilities."
+msgstr ""
+
+#: src/Admin/Page.php:94
+msgid "Nothing installed matches a vulnerability in the feed. The next check runs within a day."
+msgstr ""
+
+#: src/Admin/Page.php:99
+msgid "Known vulnerabilities, exploited first, then by severity"
+msgstr ""
+
+#: src/Admin/Page.php:100
+msgid "Software"
+msgstr ""
+
+#: src/Admin/Page.php:100
+msgid "Vulnerability"
+msgstr ""
+
+#: src/Admin/Page.php:100
+msgid "Fix"
+msgstr ""
+
+#: src/Admin/Page.php:100
+msgid "Action"
+msgstr ""
+
+#: src/Admin/Page.php:127
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Page.php:129
+msgid "Only administrators can change these settings."
+msgstr ""
+
+#: src/Admin/Page.php:139
+msgid "Wordfence Intelligence API key"
+msgstr ""
+
+#. translators: %s: a PHP constant name
+#: src/Admin/Page.php:143
+#, php-format
+msgid "Set in wp-config.php with %s."
+msgstr ""
+
+#: src/Admin/Page.php:149
+msgid "Saved. Paste a new key to replace it."
+msgstr ""
+
+#: src/Admin/Page.php:150
+msgid "Free from your Wordfence account (Integrations). It is only sent to Wordfence, to download the feed."
+msgstr ""
+
+#: src/Admin/Page.php:152
+msgid "Remove the saved key"
+msgstr ""
+
+#: src/Admin/Page.php:157
+msgid "Email"
+msgstr ""
+
+#: src/Admin/Page.php:158
+msgid "Email me when a check finds a new vulnerability"
+msgstr ""
+
+#: src/Admin/Page.php:159
+msgid "One email per check that finds something new, never the same finding twice."
+msgstr ""
+
+#: src/Admin/Page.php:160
+msgid "Send to"
+msgstr ""
+
+#: src/Admin/Page.php:161
+msgid "Leave empty for the administration email address. Separate several addresses with commas."
+msgstr ""
+
+#: src/Admin/Page.php:165
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/Page.php:175
+msgid "Vulnerability data: <a href=\"https://www.wordfence.com/threat-intel/\">Wordfence Intelligence</a>, under the <a href=\"https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/\">Wordfence Intelligence terms</a>. Exploited in the wild: CISA’s <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities catalogue</a>. Only the API key is sent; your plugins, themes and versions are matched on this server."
+msgstr ""
+
+#: src/Admin/Page.php:191
+msgid "License"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:26
+msgid "Known vulnerabilities in WordPress, plugins and themes"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:43
+msgid "No known vulnerabilities in WordPress, plugins or themes"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:45
+msgid "Security"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:52
+msgid "Vulnerability checks need a free Wordfence Intelligence API key"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:53
+msgid "Ruvelo Security Alerts checks WordPress, plugins and themes against Wordfence Intelligence, which needs a free API key."
+msgstr ""
+
+#: src/Admin/SiteHealth.php:62
+msgid "A plugin, theme or WordPress itself has a vulnerability that is being exploited"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:63
+msgid "A plugin, theme or WordPress itself has a known vulnerability"
+msgstr ""
+
+#: src/Admin/SiteHealth.php:71
+msgid "WordPress, plugins and themes haven’t been checked for vulnerabilities yet"
+msgstr ""
+
+#: src/Admin/View.php:30
+#: src/Format.php:36
+msgid "Exploited in the wild"
+msgstr ""
+
+#: src/Admin/View.php:73
+msgid "Exploited"
+msgstr ""
+
+#: src/Admin/View.php:74
+#: src/Severity.php:48
+msgid "Critical"
+msgstr ""
+
+#: src/Admin/View.php:75
+#: src/Severity.php:49
+msgid "High"
+msgstr ""
+
+#: src/Admin/View.php:76
+#: src/Severity.php:50
+msgid "Medium"
+msgstr ""
+
+#: src/Admin/View.php:77
+msgid "Low or not rated"
+msgstr ""
+
+#. translators: 1: number of plugins, 2: number of themes
+#: src/Admin/View.php:100
+#, php-format
+msgid "WordPress, %1$s and %2$s"
+msgstr ""
+
+#. translators: 1: what was checked, 2: how long ago
+#: src/Admin/View.php:109
+#, php-format
+msgid "Checked %1$s %2$s."
+msgstr ""
+
+#: src/Admin/View.php:110
+msgid "Not checked yet: add your free Wordfence Intelligence API key."
+msgstr ""
+
+#: src/Admin/View.php:111
+msgid "Not checked yet: the vulnerability feed couldn’t be downloaded."
+msgstr ""
+
+#: src/Admin/View.php:113
+msgid "The first check is running in the background."
+msgstr ""
+
+#: src/Admin/View.php:114
+msgid "Not checked yet."
+msgstr ""
+
+#. translators: 1: number of vulnerabilities, 2: number exploited
+#: src/Admin/View.php:132
+#, php-format
+msgid "%1$s known vulnerability, %2$s exploited in the wild. Update today."
+msgid_plural "%1$s known vulnerabilities, %2$s exploited in the wild. Update today."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of vulnerabilities
+#: src/Admin/View.php:136
+#, php-format
+msgid "%s known vulnerability."
+msgid_plural "%s known vulnerabilities."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Format.php:21
+msgid "WordPress"
+msgstr ""
+
+#: src/Format.php:22
+msgid "Theme"
+msgstr ""
+
+#: src/Format.php:23
+msgid "Plugin"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: installed version, 3: "plugin" or "theme"
+#: src/Format.php:43
+#, php-format
+msgid "%1$s %2$s (%3$s)"
+msgstr ""
+
+#. translators: %s: version number
+#: src/Format.php:58
+#, php-format
+msgid "Fixed in %s. Update to it or later."
+msgstr ""
+
+#: src/Format.php:61
+msgid "A fix is available. Update to the latest version."
+msgstr ""
+
+#: src/Format.php:65
+msgid "No fix yet. Keep WordPress updated and watch for a release."
+msgstr ""
+
+#: src/Format.php:66
+msgid "No fix yet. Consider deactivating and deleting it until there is one."
+msgstr ""
+
+#. translators: %s: date
+#: src/Format.php:79
+#, php-format
+msgid "Attackers are using this flaw. CISA listed it on %s."
+msgstr ""
+
+#: src/Format.php:81
+msgid "Known to be used in ransomware campaigns."
+msgstr ""
+
+#: src/Format.php:93
+msgid "CISA’s catalogue of exploited vulnerabilities couldn’t be read, so exploited flaws may not be marked. The next check tries again."
+msgstr ""
+
+#: src/Format.php:97
+msgid "Wordfence refused the API key. Check that it is copied in full, or create a new one in your Wordfence account."
+msgstr ""
+
+#: src/Format.php:98
+msgid "Wordfence asked to slow down (too many requests). The next daily check tries again."
+msgstr ""
+
+#: src/Format.php:99
+msgid "The Wordfence feed was downloaded but couldn’t be read. The next check tries again."
+msgstr ""
+
+#: src/Format.php:100
+msgid "Wordfence couldn’t be reached from this server. The next check tries again; if it keeps failing, ask your host whether outgoing requests to www.wordfence.com are allowed."
+msgstr ""
+
+#: src/Format.php:107
+msgid "never"
+msgstr ""
+
+#. translators: %s: a time difference, like "3 hours"
+#: src/Format.php:111
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: src/Links.php:25
+msgid "Update WordPress"
+msgstr ""
+
+#: src/Links.php:42
+msgid "Update now"
+msgstr ""
+
+#: src/Links.php:46
+msgid "Check for updates"
+msgstr ""
+
+#: src/Links.php:49
+msgid "Manage plugins"
+msgstr ""
+
+#: src/Links.php:49
+msgid "Manage themes"
+msgstr ""
+
+#. translators: 1: site name, 2: number of new vulnerabilities, 3: how many of them are exploited
+#: src/Notifications.php:57
+#, php-format
+msgid "[%1$s] %2$d new vulnerability, %3$d exploited in the wild"
+msgid_plural "[%1$s] %2$d new vulnerabilities, %3$d exploited in the wild"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: site name, 2: number of new vulnerabilities
+#: src/Notifications.php:59
+#, php-format
+msgid "[%1$s] %2$d new vulnerability in your plugins, themes or WordPress"
+msgid_plural "[%1$s] %2$d new vulnerabilities in your plugins, themes or WordPress"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Notifications.php:62
+msgid "A daily check found new known vulnerabilities in software installed on your site."
+msgstr ""
+
+#. translators: %s: link to the Security alerts screen
+#: src/Notifications.php:75
+#, php-format
+msgid "Update links and every open finding: %s"
+msgstr ""
+
+#: src/Notifications.php:77
+msgid "Vulnerability data: Wordfence Intelligence. Exploited in the wild: CISA KEV."
+msgstr ""
+
+#. translators: %s: link to the settings
+#: src/Notifications.php:79
+#, php-format
+msgid "You get this email because security alert emails are on. Turn them off: %s"
+msgstr ""
+
+#: src/Severity.php:51
+msgid "Low"
+msgstr ""
+
+#: src/Severity.php:52
+msgid "Not rated"
+msgstr ""

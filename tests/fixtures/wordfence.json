@@ -1,0 +1,166 @@
+{
+  "11111111-1111-4111-8111-111111111111": {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "title": "Contact Form 7 <= 5.8.1 - Unauthenticated Arbitrary File Upload",
+    "software": [
+      {
+        "type": "plugin",
+        "name": "Contact Form 7",
+        "slug": "contact-form-7",
+        "affected_versions": {
+          "* - 5.8.1": {"from_version": "*", "from_inclusive": true, "to_version": "5.8.1", "to_inclusive": true}
+        },
+        "patched": true,
+        "patched_versions": ["5.8.2", "5.8.4"],
+        "remediation": "Update to version 5.8.2, or a newer patched version"
+      }
+    ],
+    "informational": false,
+    "description": "A {tricky} description with \"quotes\", a backslash \\ and a closing brace }.",
+    "references": ["https://nvd.nist.gov/vuln/detail/CVE-2099-0001", "https://www.wordfence.com/threat-intel/vulnerabilities/id/11111111-1111-4111-8111-111111111111?source=api-prod"],
+    "cwe": {"id": 434, "name": "Unrestricted Upload", "description": "x"},
+    "cvss": {"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L", "score": 7.3, "rating": "High"},
+    "cve": "CVE-2099-0001",
+    "cve_link": "https://www.cve.org/CVERecord?id=CVE-2099-0001",
+    "researchers": ["Someone"],
+    "published": "2099-01-01 00:00:00",
+    "updated": "2099-01-02 00:00:00",
+    "copyrights": {
+      "message": "This record contains material that is subject to copyright",
+      "defiant": {"notice": "Copyright 2012-2099 Defiant Inc.", "license": "Defiant", "license_url": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"},
+      "mitre": {"notice": "Copyright 1999-2099 The MITRE Corporation", "license": "MITRE", "license_url": "https://www.cve.org/Legal/TermsOfUse"}
+    }
+  },
+  "22222222-2222-4222-8222-222222222222": {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "title": "WordPress Core < 6.9.1 - Stored Cross-Site Scripting",
+    "software": [
+      {
+        "type": "core",
+        "name": "WordPress Core",
+        "slug": "wordpress",
+        "affected_versions": {
+          "6.9 - 6.9.0": {"from_version": "6.9", "from_inclusive": true, "to_version": "6.9.1", "to_inclusive": false}
+        },
+        "patched": true,
+        "patched_versions": ["6.9.1"],
+        "remediation": "Update to 6.9.1"
+      }
+    ],
+    "description": "Core.",
+    "references": ["https://www.wordfence.com/threat-intel/vulnerabilities/id/22222222-2222-4222-8222-222222222222"],
+    "cwe": null,
+    "cvss": {"vector": "x", "score": 9.1, "rating": "Critical"},
+    "cve": null,
+    "cve_link": null,
+    "researchers": [],
+    "published": "2099-01-01 00:00:00",
+    "updated": null,
+    "copyrights": {}
+  },
+  "33333333-3333-4333-8333-333333333333": {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "title": "Twenty Twenty-Five <= 1.9 - Missing Authorization",
+    "software": [
+      {
+        "type": "theme",
+        "name": "Twenty Twenty-Five",
+        "slug": "twentytwentyfive",
+        "affected_versions": {
+          "* - 1.9": {"from_version": "*", "from_inclusive": true, "to_version": "1.9", "to_inclusive": true}
+        },
+        "patched": false,
+        "patched_versions": [],
+        "remediation": "No known patch available."
+      }
+    ],
+    "description": "Theme.",
+    "references": [],
+    "cwe": null,
+    "cvss": {"vector": "x", "score": 4.3, "rating": "Medium"},
+    "cve": "CVE-2099-0003",
+    "cve_link": null,
+    "researchers": [],
+    "published": "2099-01-01 00:00:00",
+    "updated": null,
+    "copyrights": {}
+  },
+  "44444444-4444-4444-8444-444444444444": {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "title": "Akismet <= 4.0 - Old flaw",
+    "software": [
+      {
+        "type": "plugin",
+        "name": "Akismet",
+        "slug": "akismet",
+        "affected_versions": {
+          "* - 4.0": {"from_version": "*", "from_inclusive": true, "to_version": "4.0", "to_inclusive": true}
+        },
+        "patched": true,
+        "patched_versions": ["4.0.1"],
+        "remediation": "Update"
+      }
+    ],
+    "description": "Not affected at 5.3.",
+    "references": [],
+    "cwe": null,
+    "cvss": {"vector": "x", "score": 9.8, "rating": "Critical"},
+    "cve": "CVE-2099-0004",
+    "cve_link": null,
+    "researchers": [],
+    "published": "2099-01-01 00:00:00",
+    "updated": null,
+    "copyrights": {}
+  },
+  "55555555-5555-4555-8555-555555555555": {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "title": "Hello Dolly - Informational",
+    "software": [
+      {
+        "type": "plugin",
+        "name": "Contact Form 7",
+        "slug": "contact-form-7",
+        "affected_versions": {"*": {"from_version": "*", "from_inclusive": true, "to_version": "*", "to_inclusive": true}},
+        "patched": false,
+        "patched_versions": [],
+        "remediation": ""
+      }
+    ],
+    "informational": true,
+    "description": "Informational records are not vulnerabilities.",
+    "references": [],
+    "cwe": null,
+    "cvss": null,
+    "cve": null,
+    "cve_link": null,
+    "researchers": [],
+    "published": "2099-01-01 00:00:00",
+    "updated": null,
+    "copyrights": {}
+  },
+  "66666666-6666-4666-8666-666666666666": {
+    "id": "66666666-6666-4666-8666-666666666666",
+    "title": "Some Plugin Not Installed",
+    "software": [
+      {
+        "type": "plugin",
+        "name": "Not installed",
+        "slug": "not-installed",
+        "affected_versions": {"*": {"from_version": "*", "from_inclusive": true, "to_version": "*", "to_inclusive": true}},
+        "patched": false,
+        "patched_versions": [],
+        "remediation": ""
+      }
+    ],
+    "description": "",
+    "references": [],
+    "cwe": null,
+    "cvss": {"vector": "x", "score": 10.0, "rating": "Critical"},
+    "cve": null,
+    "cve_link": null,
+    "researchers": [],
+    "published": "2099-01-01 00:00:00",
+    "updated": null,
+    "copyrights": {}
+  }
+}
