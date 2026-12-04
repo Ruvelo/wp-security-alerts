@@ -6,7 +6,7 @@
  * Description:       Know when WordPress, a plugin or a theme on your site has a known vulnerability. Exploited flaws first, each with the version that fixes it.
  * Version:           1.0.0
  * Requires at least: 7.0
- * Requires PHP:      8.1
+ * Requires PHP:      8.2
  * Author:            Ruvelo
  * Author URI:        https://github.com/Ruvelo
  * License:           GPL-2.0-or-later

@@ -10,7 +10,7 @@ Thanks for helping! Bug reports, docs fixes and features are all welcome.
 
 ## Setup
 
-You need PHP 8.1+, Composer and WP-CLI. No database server: locally, WordPress runs on SQLite.
+You need PHP 8.2+, Composer and WP-CLI. No database server: locally, WordPress runs on SQLite.
 
 ```bash
 git clone https://github.com/<you>/wp-security-alerts && cd wp-security-alerts
@@ -27,7 +27,7 @@ Sign in at `http://localhost:8991/wp-admin` as `admin` / `password`. Real checks
 | Command | What it does |
 |---|---|
 | `composer test` | PHPUnit integration tests (wp-phpunit; SQLite locally, MySQL in CI). `WP_MULTISITE=1 composer test` runs them on multisite |
-| `composer lint` | Code style (Pint) and the WordPress security, i18n and PHP 8.1+ compatibility sniffs (PHPCS) |
+| `composer lint` | Code style (Pint) and the WordPress security, i18n and PHP 8.2+ compatibility sniffs (PHPCS) |
 | `composer format` | Fix code style |
 | `composer analyse` | Static analysis (PHPStan level 8 with the WordPress extension) |
 | `composer zip` | Build `build/ruvelo-security-alerts.zip` |
@@ -57,7 +57,7 @@ src/Cli/                    WP-CLI
 
 ## Style
 
-- `declare(strict_types=1)` everywhere, typed properties and return types; nothing newer than PHP 8.1.
+- `declare(strict_types=1)` everywhere, typed properties and return types; nothing newer than PHP 8.2.
 - No `@phpstan-ignore` or baseline entries: fix the cause. `phpcs:ignore` only with a reason.
 - Comments explain *why*, not *what*.
 - No request from an admin page load; downloads only from WP-Cron or WP-CLI.

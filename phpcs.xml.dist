@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <ruleset name="Ruvelo Security Alerts">
-    <description>WordPress security, database, i18n and PHP sniffs, and PHP 8.1+ compatibility. Code style is Pint's job (PSR-12, Laravel preset).</description>
+    <description>WordPress security, database, i18n and PHP sniffs, and PHP 8.2+ compatibility. Code style is Pint's job (PSR-12, Laravel preset).</description>
 
     <file>.</file>
     <exclude-pattern>/vendor/*</exclude-pattern>
@@ -17,7 +17,7 @@
     <arg value="sp"/>
 
     <config name="minimum_wp_version" value="7.0"/>
-    <config name="testVersion" value="8.1-"/>
+    <config name="testVersion" value="8.2-"/>
 
     <rule ref="PHPCompatibilityWP"/>
     <!-- PHPCompatibility 9 doesn't know enums: $this in an enum method is fine. -->

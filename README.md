@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/Ruvelo/wp-security-alerts/actions/workflows/tests.yml"><img src="https://github.com/Ruvelo/wp-security-alerts/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/WordPress-7.0%2B-3d4eff" alt="WordPress 7.0+">
-  <img src="https://img.shields.io/badge/PHP-8.1%2B-3d4eff" alt="PHP 8.1+">
+  <img src="https://img.shields.io/badge/PHP-8.2%2B-3d4eff" alt="PHP 8.2+">
   <img src="https://img.shields.io/badge/PHPStan-level%208-3d4eff" alt="PHPStan level 8">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--2.0--or--later-3d4eff" alt="GPL-2.0-or-later"></a>
 </p>
@@ -57,7 +57,7 @@ Why not the shared [`ruvelo/security-advisories`](https://github.com/Ruvelo/secu
 
 ## Requirements
 
-- WordPress 7.0+, PHP 8.1+ (tested on 8.1 to 8.5)
+- WordPress 7.0+, PHP 8.2+ (tested on 8.2 to 8.5)
 - Outgoing HTTPS to `www.wordfence.com` and `www.cisa.gov`
 - WP-Cron, or a real cron job calling it (or `wp ruvelo-security-alerts check`)
 
